@@ -1,0 +1,86 @@
+:root {
+  --font-display: 'DM Mono', 'Courier New', monospace;
+  --font-ui: system-ui, -apple-system, sans-serif;
+
+  --radius-card: 24px;
+  --radius-btn: 12px;
+
+  --transition-state: 300ms ease-out;
+  --transition-fast: 150ms ease-out;
+
+  --shadow-card: 0 8px 40px rgba(0, 0, 0, 0.18);
+}
+
+/* IDLE */
+[data-state='IDLE'] {
+  --accent:        #6b7280;
+  --accent-light:  #e5e7eb;
+  --accent-ring:   #9ca3af;
+  --bg-card:       #1f2937;
+  --bg-page:       #111827;
+  --text-primary:  #f9fafb;
+  --text-secondary:#9ca3af;
+  --btn-primary-bg:#4b5563;
+  --btn-primary-fg:#f9fafb;
+  --progress-track:#374151;
+  --progress-fill: #6b7280;
+}
+
+/* FOCUS */
+[data-state='FOCUS'] {
+  --accent:        #ef4444;
+  --accent-light:  #fef2f2;
+  --accent-ring:   #f87171;
+  --bg-card:       #1c0a0a;
+  --bg-page:       #0f0505;
+  --text-primary:  #fff1f0;
+  --text-secondary:#fca5a5;
+  --btn-primary-bg:#ef4444;
+  --btn-primary-fg:#ffffff;
+  --progress-track:#3f1010;
+  --progress-fill: #ef4444;
+}
+
+/* BREAK */
+[data-state='BREAK'] {
+  --accent:        #10b981;
+  --accent-light:  #f0fdf4;
+  --accent-ring:   #34d399;
+  --bg-card:       #061410;
+  --bg-page:       #030a07;
+  --text-primary:  #ecfdf5;
+  --text-secondary:#6ee7b7;
+  --btn-primary-bg:#10b981;
+  --btn-primary-fg:#ffffff;
+  --progress-track:#052e16;
+  --progress-fill: #10b981;
+}
+
+/* PAUSED (inherits the underlying state's hue, desaturated) */
+[data-state='PAUSED'][data-paused-from='FOCUS'] {
+  --accent:        #9b6464;
+  --accent-light:  #f5e8e8;
+  --accent-ring:   #c08080;
+  --bg-card:       #1a1010;
+  --bg-page:       #0d0808;
+  --text-primary:  #f0e6e6;
+  --text-secondary:#c08080;
+  --btn-primary-bg:#7a4f4f;
+  --btn-primary-fg:#f0e6e6;
+  --progress-track:#2e1a1a;
+  --progress-fill: #9b6464;
+}
+
+[data-state='PAUSED'][data-paused-from='BREAK'] {
+  --accent:        #4a8a72;
+  --accent-light:  #e6f5ee;
+  --accent-ring:   #6aaa8f;
+  --bg-card:       #091410;
+  --bg-page:       #050d09;
+  --text-primary:  #e0f0eb;
+  --text-secondary:#6aaa8f;
+  --btn-primary-bg:#3a6e59;
+  --btn-primary-fg:#e0f0eb;
+  --progress-track:#0e2a1f;
+  --progress-fill: #4a8a72;
+}
