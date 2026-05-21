@@ -9,7 +9,7 @@ npm install
 npm run dev   # http://localhost:5173
 ```
 
-Deployed URL: <!-- add after deployment -->
+Deployed URL: https://pomodoro-beige-kappa.vercel.app
 
 ---
 

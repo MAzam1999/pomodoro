@@ -20,7 +20,7 @@ npm run preview  # preview production build locally
 
 ## Deployed
 
-<!-- Add Vercel/Netlify URL here after deployment -->
+https://pomodoro-beige-kappa.vercel.app
 
 ## Stack
 
